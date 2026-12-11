@@ -23,6 +23,9 @@ jobs:
         with:
           channel: stable
 
+      - name: Create Android project
+        run: flutter create --platforms=android --project-name project_messenger --org com.projectmessenger .
+
       - name: Get dependencies
         run: flutter pub get
 
